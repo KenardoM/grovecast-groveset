@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the GROVESET-1 dataset."
+title: "Green Walls, Grey Skies: code for GROVESET-1 and GROVECAST"
+type: software
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - family-names: Matherson
+    given-names: Kenardo
+    affiliation: "Independent researcher, Kingston, Jamaica"
+    email: kenardomatherson1@gmail.com
+repository-code: "https://github.com/YOUR-GITHUB-NAME/green-walls-grey-skies"
+keywords:
+  - mangroves
+  - Sentinel-2
+  - deep learning
+  - semantic segmentation
+  - tropical cyclones
+  - Google Earth Engine
+  - Jamaica
+references:
+  - type: dataset
+    title: "GROVESET-1: a spatially blocked Sentinel-2 benchmark for mangrove segmentation"
+    version: "1.0"
+    authors:
+      - family-names: Matherson
+        given-names: Kenardo
+    doi: 10.5281/zenodo.25134069
+    year: 2026
